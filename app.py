@@ -1,6 +1,7 @@
 import io
 import time
 
+import cv2
 import numpy as np
 import pandas as pd
 import streamlit as st
@@ -12,7 +13,6 @@ from utils.detector import detect_objects
 from utils.evaluation import cer, wer
 from utils.retrieval import retrieve_information
 from utils.translation import translate_text
-
 
 st.set_page_config(page_title="Visual Search & Intelligent OCR",page_icon="🔎",layout="wide")
 st.title("🔎 Visual Search & Intelligent OCR")
